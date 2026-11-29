@@ -45,7 +45,7 @@ def post_rows(table, rows, supabase_url, service_key):
 
 
 def main():
-    supabase_url = os.environ["SUPABASE_URL"].rstrip("/")
+    supabase_url = os.environ["SUPABASE_URL"].strip().rstrip("/")
     service_key = os.environ["SUPABASE_SERVICE_KEY"]
 
     data = http_json(RELAY_URL, headers={"User-Agent": "CollecteurMASI/1.0"})
